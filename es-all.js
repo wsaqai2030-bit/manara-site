@@ -170,7 +170,7 @@ try{
       [].forEach.call(document.querySelectorAll('img[src*="08312022083631630f1d8fa749e"],img[src*="08312022092505630f28f121fce"]'),function(x){x.removeAttribute('srcset');x.src='https://assets.wuiltweb.com/241623/101220261315126accdd60c343d.webp';});
       var L=document.querySelectorAll('[class*="LanguageSwitcher_languageName"]');
       for(var j=0;j<L.length;j++) if(L[j].textContent.trim()==='Spanish') L[j].textContent='Español';
-      var A=document.querySelectorAll('header a[href],footer a[href]');
+      var A=document.querySelectorAll('header a,footer a');
       for(var k=0;k<A.length;k++){
         var a=A[k], h=a.getAttribute('href')||'', m=MAP[h];
         if(m){ a.setAttribute('href',m[0]); if(m[1]) setLabel(a,m[1]); continue; }
@@ -181,7 +181,7 @@ try{
         if(dh==='/es/academia'||dh==='/es/lote-maestro-de-relleno'){ if(li) li.classList.add('am-es-hide'); a.classList.add('am-es-hide'); continue; }
         if(dh==='/es/comercio-de-manara'){ if(t!=='am-mining') setLabel(a,'AM-MINING'); }
         else if(dh==='/es/nuestro-producto'){ if(t!=='am-plast') setLabel(a,'AM-PLAST'); }
-        else if(dh==='/es'||dh==='/es/'||(t==='página de inicio')){ if(/^p[aá]gina de inicio$/i.test(t)) { setLabel(a,'INICIO'); if(!h||h==='') a.setAttribute('href','/es'); } }
+        else if(dh==='/es'||dh==='/es/'||(t==='página de inicio')||(t==='inicio'&&!h)){ if(/^p[aá]gina de inicio$/i.test(t)) setLabel(a,'INICIO'); if(!h) a.setAttribute('href','/es'); }
         /* active underline mirrors the English site */
         if(a.closest('header')){
           var on=(dh===cur)||(dh==='/es/nuestro-producto'&&(cur==='/es/nuestro-producto'||cur==='/es/pellets-de-polipropileno'||cur==='/es/pellets-de-polietileno'));
