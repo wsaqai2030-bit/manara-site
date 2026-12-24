@@ -96,7 +96,7 @@ try{
 
   /* Spanish theme loads Karla only: load the same brand fonts the English site uses */
   if(!document.getElementById('am-pt-fonts')){var fl=document.createElement('link');fl.id='am-pt-fonts';fl.rel='stylesheet';fl.href='https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap';(document.head||document.documentElement).appendChild(fl);}
-  var CT='/pt/contate-nos', ET='/pt/'+encodeURI('ética-de-negocios');
+  var CT='/pt/contate-nos', ET='/pt/'+encodeURI('ética-empresarial');
   function path(){ var p=location.pathname; try{p=decodeURI(p);}catch(e){} return p.replace(/\/+$/,'').toLowerCase(); }
   /* Legacy Spanish pages with no English counterpart -> send to the new equivalents */
   var RED={'/pt/academia':'/pt','/pt/contact-us':'/pt/contate-nos','/pt/lote-mestre-de-enchimento':'/pt/plástico','/pt/plastico':'/pt/plástico','/pt/am-mining':'/pt/sou-mineração','/pt/contacto':'/pt/contate-nos','/pt/quienes-somos':'/pt/sobre-nós','/pt/etica-empresarial':'/pt/%C3%A9tica-empresarial'};
@@ -359,7 +359,7 @@ try{
 /* AM-PLAST v1 (2026-10-13): unified Recycled PP & PE page (data-driven). Edit the G array to change grades / MFR. */
 (function(){
  if(window.__amPlastPT) return; window.__amPlastPT=1;
- var P=location.pathname.replace(/\/$/,'');
+ var P=location.pathname;try{P=decodeURIComponent(P).normalize('NFC')}catch(e){}P=P.replace(/\/$/,'');
  if(P==='/pt/grânulos-de-polipropileno'||P==='/pt/grânulos-de-polietileno'){
   location.replace('/pt/plástico'+(P==='/pt/grânulos-de-polipropileno'?'#polypropylene':'#polyethylene'));return;
  }
@@ -523,7 +523,7 @@ try{
  }
  var FACTS=[['Empresa','Al Manara for Investment and Commercial Agencies'],['Forma jurídica','Sociedade limitada, Egito'],['Fundação','2020, com raízes de manufatura familiar desde 1999'],['Equipe','De 11 a 50 pessoas'],['Linhas de negócio','Al Manara Plast e Al Manara Mining'],['Regiões de exportação','Europa, África e Oriente Médio'],['Fichas de dados de segurança','Inglês, francês, espanhol e português'],['Tempo de resposta','Em um dia útil']];
  function facts(){
-  return '<section class="ab-s l"><div class="ab-w"><div class="ab-k">DADOS DA EMPRESA</div><h2>Saiba com quem você está tratando</h2><div class="ab-fg"><div class="ab-fc ab-r">'+FACTS.map(function(f){return '<div class="ab-fr2"><span>'+f[0]+'</span><b>'+f[1]+'</b></div>'}).join('')+'</div><div class="ab-r"><div class="ab-of"><div class="t">'+ic(PIN,18)+'SEDE LEGAL</div><p>47 Neighborhood 41, Cidade de 10 de Ramadã, Egito</p></div><div class="ab-of"><div class="t">'+ic(PIN,18)+'ESCRITÓRIO CENTRAL</div><p>E9 Sky Degla1, Cidade de 10 de Ramadã, Egito<span>Reuniões com hora marcada</span></p></div><a class="ab-b n" href="/pt/contate-nos">Contate-nos '+ic(ARW,18)+'</a></div></div></div></section>';
+  return '<section class="ab-s l"><div class="ab-w"><div class="ab-k">DADOS DA EMPRESA</div><h2>Saiba com quem você está tratando</h2><div class="ab-fg"><div class="ab-fc ab-r">'+FACTS.map(function(f){return '<div class="ab-fr2"><span>'+f[0]+'</span><b>'+f[1]+'</b></div>'}).join('')+'</div><div class="ab-r"><div class="ab-of"><div class="t">'+ic(PIN,18)+'ESCRITÓRIO CENTRAL</div><p>E9 Sky Degla1, Cidade de 10 de Ramadã, Egito<span>Reuniões com hora marcada</span></p></div><a class="ab-b n" href="/pt/contate-nos">Contate-nos '+ic(ARW,18)+'</a></div></div></div></section>';
  }
  function counters(w){
   [].slice.call(w.querySelectorAll('[data-n]')).forEach(function(e){
@@ -678,8 +678,8 @@ try{
  function main(){
   return '<section class="ct-main"><div class="ct-w"><div class="ct-g"><div class="ct-col ct-r">'+
   '<a class="ct-cd ct-wa" href="'+WA+'" target="_blank" rel="noopener"><div class="ct-ic">'+ic(I.wa,28)+'</div><div><h3>A FORMA MAIS RÁPIDA DE FALAR CONOSCO</h3><b>WhatsApp +20 11 4600 6496</b><small>Equipe de suporte técnico</small><span class="go">Iniciar chat '+ic(I.arw,16)+'</span></div></a>'+
-  '<div class="ct-cd"><div class="ct-ic">'+ic(I.mail,24)+'</div><div><h3>CORREO ELECTRÓNICO</h3><a href="mailto:info@manaragrp.com">info@manaragrp.com</a><a href="mailto:waleed@manaragrp.com">waleed@manaragrp.com</a></div></div>'+
-  '<div class="ct-cd"><div class="ct-ic">'+ic(I.pin,24)+'</div><div><h3>ESCRITÓRIO CENTRAL</h3><b style="font-size:16.5px">E9 Sky Degla1, Cidade de 10 de Ramadã, Egito</b><small>Sede legal: 47 Neighborhood 41, Cidade de 10 de Ramadã</small></div></div></div>'+
+  '<div class="ct-cd"><div class="ct-ic">'+ic(I.mail,24)+'</div><div><h3>E-MAIL</h3><a href="mailto:info@manaragrp.com">info@manaragrp.com</a><a href="mailto:waleed@manaragrp.com">waleed@manaragrp.com</a></div></div>'+
+  '<div class="ct-cd"><div class="ct-ic">'+ic(I.pin,24)+'</div><div><h3>ESCRITÓRIO CENTRAL</h3><b style="font-size:16.5px">E9 Sky Degla1, Cidade de 10 de Ramadã, Egito</b></div></div></div>'+
   '<div class="ct-fm ct-r"><h2>Envie-nos sua necessidade</h2><p>Preencha o formulário e responderemos por e-mail ou WhatsApp.</p><div id="ct-slot"></div><div class="ct-nt">Usamos seus dados somente para responder à sua consulta.</div></div></div></div></section>';
  }
  function steps(){return '<section class="ct-s"><div class="ct-w"><div class="ct-k">PARA UMA RESPOSTA MAIS RÁPIDA</div><h2>O que incluir na sua mensagem</h2><div class="ct-st">'+STEPS.map(function(s){return '<div class="ct-sp ct-r"><div class="ct-ic">'+ic(I[s[0]],24)+'</div><b>'+s[1]+'</b><span>'+s[2]+'</span></div>'}).join('')+'</div></div></section>'}
@@ -1024,8 +1024,8 @@ body[data-amu="ca"] [data-amp="tl"],body[data-amu="tl"] [data-amp="ca"]{display:
   if(!form||form.__amF)return;var box=form.querySelector('[class*="_contactInfo_"]');if(!box)return;form.__amF=1;
   var it={};A(box.children).forEach(function(c){var i=c.querySelector('i');if(!i)return;if(/la-map/.test(i.className))it.m=c;else if(/la-phone/.test(i.className))it.p=c;else if(/la-at/.test(i.className))it.e=c;});
   function set(c,l,h){if(!c)return;var a=c.querySelector('h4'),b=c.querySelector('p');if(a)a.textContent=l;if(b)b.innerHTML=h;}
-  set(it.m,'Endereço','Escritório central: E9 Sky Degla1, Cidade de 10 de Ramadã<br>Bairro 41, Edifício 47, Cidade de 10 de Ramadã, Egito 44629');
-  set(it.p,'Teléfono','+2 011 46 00 64 96 (suporte técnico, WhatsApp)');
+  set(it.m,'Endereço','Escritório central: E9 Sky Degla1, Cidade de 10 de Ramadã, Egito');
+  set(it.p,'Telefone','+20 11 4600 6496 (suporte técnico, WhatsApp)');
   set(it.e,'E-mail','info@manaragrp.com<br>waleed@manaragrp.com');
   [it.m,it.p,it.e].forEach(function(c){if(c)box.appendChild(c);});
   var de=form.querySelector('[class*="_sectionDescription_"]');if(de)de.style.display='none';
@@ -1075,9 +1075,10 @@ try{
 /* AM-SDS ES (2026-11-04): multilingual SDS center (FR/ES/PT) - protected view-only viewer */
 (function(){
  if(window.__amSdsPt) return; window.__amSdsPt=1;
- if(location.pathname.replace(/\/$/,'')!=='/pt/sou-mineração') return;
+ var _p=location.pathname;try{_p=decodeURIComponent(_p).normalize('NFC')}catch(e){}
+ if(_p.replace(/\/$/,'')!=='/pt/sou-mineração') return;
  var C=String.fromCharCode, B='https://assets.wuiltweb.com/241623/';
- var M={"FR":["101320261202276ace1dd382124.webp","101320261203466ace1e22d0d88.webp","101320261204056ace1e35a9ea5.webp","101320261204186ace1e42a735a.webp","101320261204326ace1e5008ce0.webp","101320261204456ace1e5d81e51.webp","101320261204506ace1e62a87ba.webp","101320261205136ace1e799e23b.webp","101320261205306ace1e8a4d612.webp"],"ES":["101320261205466ace1e9a3de5a.webp","101320261206026ace1eaa2a563.webp","101320261206176ace1eb9e6e5f.webp","101320261206376ace1ecdc012b.webp","101320261206506ace1edac0e46.webp","101320261209076ace1f6311e74.webp","101320261214166ace2098d61f6.webp","101320261214326ace20a84ca60.webp"],"PT":["101320261214456ace20b5c35b7.webp","101320261214596ace20c3b762c.webp","101320261215186ace20d64be7e.webp","101320261215306ace20e286b33.webp","101320261215446ace20f083bf5.webp","101320261215556ace20fb4b335.webp","101320261216126ace210c19ef2.webp","101320261216346ace212203165.webp"]};
+ var M={"FR":["sds-fr-r2b-1.webp","sds-fr-r2b-2.webp","sds-fr-r2b-3.webp","sds-fr-r2b-4.webp","sds-fr-r2b-5.webp","sds-fr-r2b-6.webp","sds-fr-r2b-7.webp","sds-fr-r2b-8.webp","sds-fr-r2b-9.webp"],"ES":["sds-es-r2b-1.webp","sds-es-r2b-2.webp","sds-es-r2b-3.webp","sds-es-r2b-4.webp","sds-es-r2b-5.webp","sds-es-r2b-6.webp","sds-es-r2b-7.webp","sds-es-r2b-8.webp"],"PT":["sds-pt-r2b-1.webp","sds-pt-r2b-2.webp","sds-pt-r2b-3.webp","sds-pt-r2b-4.webp","sds-pt-r2b-5.webp","sds-pt-r2b-6.webp","sds-pt-r2b-7.webp","sds-pt-r2b-8.webp"]}; B='https://cdn.jsdelivr.net/gh/wsaqai2030-bit/manara-site@cc195fefbf3f1f5ddb0399612859ca1b050d5225/sds/';
  var L=[
   {k:'FR',n:'Fran'+C(231)+'ais',pair:'Inglês + Fran'+C(231)+'ais',pages:9},
   {k:'ES',n:'Espa'+C(241)+'ol',pair:'Inglês + Espa'+C(241)+'ol',pages:8},
