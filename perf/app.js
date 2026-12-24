@@ -1236,3 +1236,22 @@ function go(){var n=0,iv=setInterval(function(){fix();if(++n>15)clearInterval(iv
 function start(){go();document.addEventListener('click',function(){setTimeout(go,400)},true);window.addEventListener('popstate',go)}
 if(window.__amHyd)window.__amHyd(start);else if(document.readyState==='complete')setTimeout(start,1500);else window.addEventListener('load',function(){setTimeout(start,1500)});
 })();
+
+/* contact-form */
+(function(){
+if(window.__amForm)return;window.__amForm=1;
+var P=decodeURIComponent(location.pathname),L=/^\/fr(\/|$)/.test(P)?'fr':/^\/es(\/|$)/.test(P)?'es':/^\/pt(\/|$)/.test(P)?'pt':'en';
+var MSG={en:'Material and grade, monthly quantity, destination port',fr:'Matière et grade, quantité mensuelle, port de destination',es:'Material y grado, cantidad mensual, puerto de destino',pt:'Material e grau, quantidade mensal, porto de destino'}[L];
+function fix(){[].forEach.call(document.querySelectorAll('form'),function(f){
+var t=f.querySelector('textarea'),i=[].slice.call(f.querySelectorAll('input')).filter(function(x){return x.type==='text'||x.type==='email'});
+var m=i.filter(function(x){return /mail|@|courriel|correo/i.test(x.placeholder)})[0];
+if(!t||!m)return;
+if(m.type!=='email')m.type='email';
+m.required=true;m.autocomplete='email';
+if(i[0]!==m){i[0].required=true;i[0].autocomplete='name'}
+if(t.placeholder!==MSG)t.placeholder=MSG;
+})}
+function go(){var n=0,iv=setInterval(function(){fix();if(++n>15)clearInterval(iv)},800)}
+function start(){go();document.addEventListener('click',function(){setTimeout(go,400)},true);window.addEventListener('popstate',go)}
+if(window.__amHyd)window.__amHyd(start);else if(document.readyState==='complete')setTimeout(start,1500);else window.addEventListener('load',function(){setTimeout(start,1500)});
+})();
