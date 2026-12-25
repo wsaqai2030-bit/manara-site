@@ -30,7 +30,7 @@ run('plast',null,function(){
   var pg=window.__amPlastPage,first=!root;
   if(first) root=pg.make(base);
   var a=contact;while(a.parentElement&&a.parentElement.children.length<2)a=a.parentElement;
-  a.parentElement.insertBefore(root,a);
+  a.parentElement.insertBefore(root,a);a.style.display='none';
   if(first){
    try{pg.run(root,base)}catch(e){root.className='';if(window.console)console.error('AM-PLAST',e)}
    var s=document.createElement('script');s.type='application/ld+json';s.setAttribute('data-am-plast','1');s.textContent=JSON.stringify(pg.ld);document.head.appendChild(s);
@@ -1222,8 +1222,8 @@ var key='';
 function hash(){
 var id=location.hash.slice(1),k=location.pathname+location.hash;if(k===key)return;key=k;
 try{id=decodeURIComponent(id)}catch(e){}
-var pl=/^\/plastic\/?$/.test(location.pathname);if(pl&&/^(polypropylene|polyethylene)$/.test(id))id='pl-finder';
-if(!id||(lang()&&/^(polypropylene|polyethylene)$/.test(id)))return;
+var pl=/^(\/plastic|\/es\/nuestro-producto|\/fr\/notre-produit|\/pt\/pl%C3%A1stico)\/?$/i.test(location.pathname);if(pl&&/^(polypropylene|polyethylene)$/.test(id))id='pl-finder';
+if(!id)return;
 var stop=0,n=0,good=0,ev=['wheel','touchmove','keydown','mousedown'];
 function off(){stop=1;ev.forEach(function(e){window.removeEventListener(e,off,true)})}
 ev.forEach(function(e){window.addEventListener(e,off,true)});
