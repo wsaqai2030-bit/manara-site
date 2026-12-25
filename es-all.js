@@ -166,7 +166,7 @@ try{
         if(/request a quote/i.test(q[i].textContent)) q[i].textContent='Solicitar cotización';
       }
       /* mobile bar quote button + brand logo, same as English */
-      [].forEach.call(document.querySelectorAll('a[href$="/es/contact-us"],#am-mbar a[href="/contact-us"]'),function(x){x.setAttribute('href',CT);});
+      [].forEach.call(document.querySelectorAll('a[href$="/es/contact-us"],a[href$="/fr/contact-us"],a[href$="/pt/contact-us"],#am-mbar a[href="/contact-us"]'),function(x){x.setAttribute('href',CT);});
       [].forEach.call(document.querySelectorAll('img[src*="08312022083631630f1d8fa749e"],img[src*="08312022092505630f28f121fce"]'),function(x){x.removeAttribute('srcset');x.src='https://assets.wuiltweb.com/241623/101220261315126accdd60c343d.webp';});
       var L=document.querySelectorAll('[class*="LanguageSwitcher_languageName"]');
       for(var j=0;j<L.length;j++) if(L[j].textContent.trim()==='Spanish') L[j].textContent='Español';

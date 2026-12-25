@@ -99,7 +99,7 @@ try{
   var CT='/fr/nous-contacter', ET='/fr/l%27%C3%A9thique-des-affaires';
   function path(){ var p=location.pathname; try{p=decodeURI(p);}catch(e){} return p.replace(/\/+$/,'').toLowerCase(); }
   /* Legacy Spanish pages with no English counterpart -> send to the new equivalents */
-  var RED={'/fr/académie':'/fr','/es/contact-us':'/fr/nous-contacter','/fr/mélange-maître-de-remplissage':'/fr/notre-produit','/es/plastico':'/fr/notre-produit','/es/am-mining':'/fr/commerce-de-manara','/es/contacto':'/fr/nous-contacter','/es/quienes-somos':'/fr/à-propos-de-nous','/es/etica-empresarial':"/fr/l'%C3%A9thique-des-affaires"};
+  var RED={'/fr/académie':'/fr','/fr/contact-us':'/fr/nous-contacter','/fr/mélange-maître-de-remplissage':'/fr/notre-produit','/es/plastico':'/fr/notre-produit','/es/am-mining':'/fr/commerce-de-manara','/es/contacto':'/fr/nous-contacter','/es/quienes-somos':'/fr/à-propos-de-nous','/es/etica-empresarial':"/fr/l'%C3%A9thique-des-affaires"};
   if(RED[path()]){ location.replace(RED[path()]); return; }
   /* Header design identical to the English site (white bar, one row, orange active underline, orange CTA) */
   var css='html.am-fr header[class*="_navBar_"]{background:#fff!important;box-shadow:0 1px 0 rgba(15,43,79,.09);transition:transform .3s ease,box-shadow .3s ease}'
@@ -166,7 +166,7 @@ try{
         if(/request a quote/i.test(q[i].textContent)) q[i].textContent='Demander un devis';
       }
       /* mobile bar quote button + brand logo, same as English */
-      [].forEach.call(document.querySelectorAll('a[href$="/es/contact-us"],#am-mbar a[href="/contact-us"]'),function(x){x.setAttribute('href',CT);});
+      [].forEach.call(document.querySelectorAll('a[href$="/es/contact-us"],a[href$="/fr/contact-us"],a[href$="/pt/contact-us"],#am-mbar a[href="/contact-us"]'),function(x){x.setAttribute('href',CT);});
       [].forEach.call(document.querySelectorAll('img[src*="08312022083631630f1d8fa749e"],img[src*="08312022092505630f28f121fce"]'),function(x){x.removeAttribute('srcset');x.src='https://assets.wuiltweb.com/241623/101220261315126accdd60c343d.webp';});
       var L=document.querySelectorAll('[class*="LanguageSwitcher_languageName"]');
       for(var j=0;j<L.length;j++) if(L[j].textContent.trim()==='French') L[j].textContent='Français';
