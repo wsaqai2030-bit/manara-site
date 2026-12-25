@@ -286,7 +286,7 @@ run('home','',function(){
   return '<section class="ah-s l" id="ah-find"><div class="ah-w"><div class="k">FIND YOUR MATERIAL</div><h2>What are you producing?</h2><p class="lead">Choose your application and see the grades that fit it.</p><div class="ah-fd ah-r"><div class="ah-tabs">'+APP.map(function(a,i){return '<button class="ah-tab'+(i?'':' on')+'" data-i="'+i+'">'+a[0]+ic('arrow',18)+'</button>'}).join('')+'</div><div class="ah-pn" id="ah-pn"></div></div></div></section>';
  }
  function expertise(){
-  return '<section class="ah-s d"><div class="ah-w"><div class="ah-ex"><div class="ah-r"><div class="k">WE KNOW THE PRODUCTION LINE</div><h2>Built on production-line experience</h2><p class="lead">Our team has supervised and assembled a complete bitumen-membrane production line, end to end. We understand what the line needs from its raw materials.</p><div class="ah-fc"><div><b>IPP Raffia</b><span>for the membrane compound</span></div><div><b>HDPE film</b><span>7 '+MU+'m surface film</span></div><div><b>CaCO&#8323; filler</b><span>uncoated, top cut 20 - 45 '+MU+'m</span></div><div><b>One supplier</b><span>for polymer and filler</span></div></div><a class="ah-b o" href="/plastic#polypropylene">Materials for membrane lines '+ic('arrow',18)+'</a></div><div class="ah-ph3 ah-r"><div style="background-image:url('+B+P.mw+')"></div><div style="background-image:url('+B+P.mh+')"></div><div style="background-image:url('+B+P.me+')"></div></div></div></div></section>';
+  return '<section class="ah-s d"><div class="ah-w"><div class="ah-ex"><div class="ah-r"><div class="k">WE KNOW THE PRODUCTION LINE</div><h2>Built on production-line experience</h2><p class="lead">Our team has supervised and assembled a complete bitumen-membrane production line, end to end. We understand what the line needs from its raw materials.</p><div class="ah-fc"><div><b>IPP Raffia</b><span>for the membrane compound</span></div><div><b>HDPE film</b><span>7 '+MU+'m surface film</span></div><div><b>CaCO&#8323; filler</b><span>uncoated, top cut 20 - 45 '+MU+'m</span></div><div><b>One supplier</b><span>for polymer and filler</span></div></div><a class="ah-b o" href="/plastic#ipp-bitumen">Materials for membrane lines '+ic('arrow',18)+'</a></div><div class="ah-ph3 ah-r"><div style="background-image:url('+B+P.mw+')"></div><div style="background-image:url('+B+P.mh+')"></div><div style="background-image:url('+B+P.me+')"></div></div></div></div></section>';
  }
  function gallery(){
   return '<section class="ah-s"><div class="ah-w"><div class="k">READY FOR EXPORT</div><h2>Packed, secured and loaded</h2><p class="lead">Real loads from our shipments: woven bags, jumbo bags and branded 25 kg bags, loaded in full containers.</p><div class="ah-gal">'+GAL.map(function(g){return '<div class="ah-g ah-r" style="background-image:url('+B+g[0]+')"><span>'+g[1]+'</span></div>'}).join('')+'</div><div class="ah-gs"><div>'+ic('box',22)+'Woven bags, jumbo bags or 25 kg bags</div><div>'+ic('ship',22)+'Full container loads from Egyptian ports</div><div>'+ic('doc',22)+'Complete shipping documents</div></div></div></section>';
@@ -1193,5 +1193,59 @@ if(t.placeholder!==MSG)t.placeholder=MSG;
 })}
 function go(){var n=0,iv=setInterval(function(){fix();if(++n>15)clearInterval(iv)},800)}
 function start(){go();document.addEventListener('click',function(){setTimeout(go,400)},true);window.addEventListener('popstate',go)}
+if(window.__amHyd)window.__amHyd(start);else if(document.readyState==='complete')setTimeout(start,1500);else window.addEventListener('load',function(){setTimeout(start,1500)});
+})();
+/* AM-LINKS: one place that keeps internal links and #section links working in all languages (2026-12-25) */
+(function(){
+if(window.__amLinks)return;window.__amLinks=1;
+var CT={es:'/es/cont%C3%A1ctenos',fr:'/fr/nous-contacter',pt:'/pt/contate-nos'},
+PL={es:'/es/nuestro-producto',fr:'/fr/notre-produit',pt:'/pt/pl%C3%A1stico'},
+ET='/fr/l%27%C3%A9thique-des-affaires',ETX=/^l.\u00e9thique des affaires$/i;
+function lang(){var m=/^\/(es|fr|pt)(\/|$)/i.exec(location.pathname);return m?m[1].toLowerCase():''}
+function all(s,f){[].forEach.call(document.querySelectorAll(s),f)}
+function txt(a){return (a.textContent||'').replace(/\s+/g,' ').trim()}
+function set(a,h){if(a.getAttribute('href')!==h)a.setAttribute('href',h)}
+function fix(){
+var L=lang();
+all('a[href*="/es/contact-us"],a[href*="/fr/contact-us"],a[href*="/pt/contact-us"]',function(a){var m=/\/(es|fr|pt)\/contact-us/.exec(a.getAttribute('href'));if(m)set(a,CT[L||m[1]])});
+if(L)all('a[href*="/plastic#"]',function(a){var m=/^(?:https?:\/\/(?:www\.)?manaragrp\.com)?\/plastic#(polypropylene|polyethylene)$/.exec(a.getAttribute('href'));if(m)set(a,PL[L]+'#'+m[1])});
+if(L==='fr'){
+all('header a:not([href]),footer a:not([href])',function(a){var t=txt(a);if(ETX.test(t))a.setAttribute('href',ET);else if(/^accueil$/i.test(t))a.setAttribute('href','/fr')});
+}
+if(/^\/am-mining\/?$/.test(location.pathname))all('a[href="#"]',function(a){if(/^AM-TL/.test(txt(a)))a.setAttribute('href','#talc-technical-center')});
+var b=document.querySelector('header [class*="mobileMenuContainer"]');
+if(b&&window.innerWidth<992){var r=b.getBoundingClientRect();if(r.width)all('header button',function(x){
+if(!/^(EN|FR|ES|PT)$/.test(txt(x))||x.style.transform)return;var q=x.getBoundingClientRect(),o=q.right+8-r.left;
+if(q.width&&q.left<r.left&&o>0&&o<60)x.style.transform='translateX(-'+Math.ceil(o)+'px)'})}
+}
+var key='';
+function hash(){
+var id=location.hash.slice(1),k=location.pathname+location.hash;if(k===key)return;key=k;
+try{id=decodeURIComponent(id)}catch(e){}
+var pl=/^\/plastic\/?$/.test(location.pathname);if(pl&&/^(polypropylene|polyethylene)$/.test(id))id='pl-finder';
+if(!id||(lang()&&/^(polypropylene|polyethylene)$/.test(id)))return;
+var stop=0,n=0,good=0,ev=['wheel','touchmove','keydown','mousedown'];
+function off(){stop=1;ev.forEach(function(e){window.removeEventListener(e,off,true)})}
+ev.forEach(function(e){window.addEventListener(e,off,true)});
+(function tick(){
+if(stop||location.pathname+location.hash!==k)return;
+var el=document.getElementById(id);
+if(el&&el.getBoundingClientRect().height){
+var h=document.querySelector('header'),hb=h?h.getBoundingClientRect().height:0,w=pl?112:Math.min(hb||80,130)+16,d=el.getBoundingClientRect().top-w,
+end=window.innerHeight+window.pageYOffset>=document.documentElement.scrollHeight-2;
+if(Math.abs(d)>12&&!(end&&d>0)){good=0;window.scrollTo({top:Math.max(0,window.pageYOffset+d),behavior:'instant'})}else good++;
+}
+if(++n<40&&good<6)setTimeout(tick,300);else off();
+})();
+}
+function pass(){fix();hash()}
+function go(){var n=0,iv=setInterval(function(){pass();if(++n>15)clearInterval(iv)},800);pass()}
+function start(){
+document.addEventListener('click',function(e){
+var a=e.target.closest&&e.target.closest('header a,footer a');
+if(a&&lang()==='fr'&&ETX.test(txt(a))&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.button){e.preventDefault();e.stopPropagation();location.href=ET;return}
+setTimeout(go,400)},true);
+window.addEventListener('popstate',go);go();
+}
 if(window.__amHyd)window.__amHyd(start);else if(document.readyState==='complete')setTimeout(start,1500);else window.addEventListener('load',function(){setTimeout(start,1500)});
 })();
