@@ -119,8 +119,8 @@ try{
   +'html.am-es #navbar-wrapper-container{position:relative!important}'
   +'html.am-es .aos-init{opacity:1!important;transform:none!important;transition:none!important}'
   +'html.am-es footer,html.am-es footer *:not(svg):not(path),html.am-es form,html.am-es form *{font-family:Inter,-apple-system,"Segoe UI",Arial,sans-serif}'
-  +'html.am-es form button:not([class*="_closeButton_"]),html.am-es form input[type=submit]{background:#0F2B4F!important;color:#fff!important;border:0!important;border-radius:8px!important;padding:12px 20px!important;height:48px;font:400 16px/1.5 Montserrat,Inter,Arial,sans-serif!important;letter-spacing:.1px;cursor:pointer;display:block;margin:0 auto 0 0!important;align-self:flex-start}'
-  +'html.am-es form button:not([class*="_closeButton_"]):hover,html.am-es form input[type=submit]:hover{background:#F2862E!important}'
+  +'html.am-es form button:not([class*="_closeButton_"]):not(.wa):not(.em),html.am-es form input[type=submit]{background:#0F2B4F!important;color:#fff!important;border:0!important;border-radius:8px!important;padding:12px 20px!important;height:48px;font:400 16px/1.5 Montserrat,Inter,Arial,sans-serif!important;letter-spacing:.1px;cursor:pointer;display:block;margin:0 auto 0 0!important;align-self:flex-start}'
+  +'html.am-es form button:not([class*="_closeButton_"]):not(.wa):not(.em):hover,html.am-es form input[type=submit]:hover{background:#F2862E!important}'
   +'@media(min-width:1200px){html.am-es footer [class*="_linkItem_"]{padding-left:5px!important;padding-right:5px!important}}'
   +'@media(min-width:992px){html.am-es #navbar-wrapper-container{height:76px!important}'
   +'html.am-es header[class*="_navBar_"]>.container{display:flex!important;align-items:center;justify-content:space-between;max-width:1320px;height:76px;padding-top:0!important;padding-bottom:0!important}'
@@ -247,10 +247,10 @@ try{
  function ic(n,s){return '<svg viewBox="0 0 24 24" width="'+(s||26)+'" height="'+(s||26)+'" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+IC[n]+'</svg>'}
  var TICK=['PP raffia (IPP)','Homopolímero de PP','HDPE','LDPE','Carbonato de calcio AM-UC','Carbonato de calcio AM-CN','Talco en polvo','Membranas asfálticas','Contenedores completos','TDS + SDS','Exportación desde Egipto'];
  var APP=[
-  ['Membranas asfálticas','Membranas asfálticas impermeabilizantes','Polímero reciclado para el compuesto y la película superficial de la membrana, más carga mineral para la formulación.',[['PP raffia (IPP), negro','Grado de PP raffia isotáctico para compuestos de membrana','/es/nuestro-producto#polypropylene'],['Película superficial de HDPE, 7 '+MU+'m','Película delgada para la superficie de la membrana, con opción de impresión','/es/nuestro-producto'],['CaCO3 sin recubrir, AM-UC20 a UC45','Carga mineral, corte superior 20 - 45 '+MU+'m','/es/comercio-de-manara']]],
-  ['Moldeo por inyección','Moldeo por inyección','Cajas, sillas, mesas, palés y artículos para el hogar.',[['Homopolímero de PP e IPP Raffia','Grados blanco, negro y de color','/es/nuestro-producto#polypropylene'],['HDPE, grado inyección','Amarillo, verde, rojo, azul y blanco','/es/nuestro-producto#polyethylene']]],
-  ['Película y lámina','Extrusión de película y lámina','PE reciclado para película y carbonato de calcio recubierto como carga funcional.',[['Grados de LDPE para película','Blanco, azul, marrón oliva, gris y negro','/es/nuestro-producto#polyethylene'],['CaCO3 recubierto, AM-CN08 a CN25','Dispersión en PE y PP, superficie lisa','/es/comercio-de-manara']]],
-  ['Soplado','Moldeo por soplado','HDPE reciclado para botellas y envases industriales.',[['HDPE, grado soplado','Negro, verde, azul, gris y amarillo','/es/nuestro-producto#polyethylene']]],
+  ['Membranas asfálticas','Membranas asfálticas impermeabilizantes','Polímero reciclado para el compuesto y la película superficial de la membrana, más carga mineral para la formulación.',[['PP raffia (IPP) para membranas asfálticas','Grados Eco, Medium y Premium, MFI 7 - 15','/es/nuestro-producto#ipp-bitumen'],['Película superficial de HDPE, 7 '+MU+'m','Película delgada para la superficie de la membrana, con opción de impresión','/es/nuestro-producto'],['CaCO3 sin recubrir, AM-UC20 a UC45','Carga mineral, corte superior 20 - 45 '+MU+'m','/es/comercio-de-manara']]],
+  ['Moldeo por inyección','Moldeo por inyección','Cajas, sillas, mesas, palés y artículos para el hogar.',[['Homopolímero de PP e IPP Raffia','Grados blanco, negro y de color','/es/nuestro-producto#polypropylene'],['HDPE, grado inyección','Amarillo, verde, rojo, azul y blanco','/es/nuestro-producto#hdpe-injection']]],
+  ['Película y lámina','Extrusión de película y lámina','PE reciclado para película y carbonato de calcio recubierto como carga funcional.',[['Grados de LDPE para película','Blanco, azul, marrón oliva, gris y negro','/es/nuestro-producto#ldpe-film'],['CaCO3 recubierto, AM-CN08 a CN25','Dispersión en PE y PP, superficie lisa','/es/comercio-de-manara']]],
+  ['Soplado','Moldeo por soplado','HDPE reciclado para botellas y envases industriales.',[['HDPE, grado soplado','Negro, verde, azul, gris y amarillo','/es/nuestro-producto#hdpe-blow']]],
   ['PVC y cables','Tuberías, perfiles y cables de PVC','Grados recubiertos con ácido esteárico para rigidez, acabado superficial y dispersión.',[['CaCO3 recubierto, AM-CN08 a CN45','Tuberías y perfiles de PVC','/es/comercio-de-manara'],['CaCO3 recubierto, AM-CN08 a CN20','Aislamiento y cubierta de cables de PVC','/es/comercio-de-manara']]],
   ['Masterbatch','Masterbatch de carga y compuestos','Grados finos hidrofóbicos para masterbatch de carbonato de calcio.',[['CaCO3 recubierto, AM-CN08 a CN10','Grados finos e hidrofóbicos','/es/comercio-de-manara']]],
   ['Pinturas y recubrimientos','Pinturas, recubrimientos y químicos para la construcción','Grados sin recubrir para blancura, apoyo a la opacidad y control de costos.',[['CaCO3 sin recubrir, AM-UC08 a UC45','Blancura de 97 % o superior','/es/comercio-de-manara'],['Talco en polvo','Para aplicaciones de alto brillo, TDS próximamente','/es/comercio-de-manara']]]
@@ -296,7 +296,7 @@ try{
   return '<section class="ah-s l" id="ah-find"><div class="ah-w"><div class="k">ENCUENTRE SU MATERIAL</div><h2>¿Qué está produciendo?</h2><p class="lead">Elija su aplicación y vea los grados que le corresponden.</p><div class="ah-fd ah-r"><div class="ah-tabs">'+APP.map(function(a,i){return '<button class="ah-tab'+(i?'':' on')+'" data-i="'+i+'">'+a[0]+ic('arrow',18)+'</button>'}).join('')+'</div><div class="ah-pn" id="ah-pn"></div></div></div></section>';
  }
  function expertise(){
-  return '<section class="ah-s d"><div class="ah-w"><div class="ah-ex"><div class="ah-r"><div class="k">CONOCEMOS LA LÍNEA DE PRODUCCIÓN</div><h2>Experiencia más allá del comercio</h2><p class="lead">Nuestro equipo supervisó y montó una línea completa de producción de membranas asfálticas, de principio a fin. Entendemos lo que la línea necesita de sus materias primas.</p><div class="ah-fc"><div><b>PP raffia (IPP)</b><span>para el compuesto de la membrana</span></div><div><b>Película de HDPE</b><span>película superficial de 7 '+MU+'m</span></div><div><b>Carga de CaCO&#8323;</b><span>sin recubrir, corte superior 20 - 45 '+MU+'m</span></div><div><b>Un solo proveedor</b><span>para polímero y carga</span></div></div><a class="ah-b o" href="/es/nuestro-producto#polypropylene">Materiales para líneas de membranas '+ic('arrow',18)+'</a></div><div class="ah-ph3 ah-r"><div style="background-image:url('+B+P.mw+')"></div><div style="background-image:url('+B+P.mh+')"></div><div style="background-image:url('+B+P.me+')"></div></div></div></div></section>';
+  return '<section class="ah-s d"><div class="ah-w"><div class="ah-ex"><div class="ah-r"><div class="k">CONOCEMOS LA LÍNEA DE PRODUCCIÓN</div><h2>Experiencia más allá del comercio</h2><p class="lead">Nuestro equipo supervisó y montó una línea completa de producción de membranas asfálticas, de principio a fin. Entendemos lo que la línea necesita de sus materias primas.</p><div class="ah-fc"><div><b>PP raffia (IPP)</b><span>para el compuesto de la membrana</span></div><div><b>Película de HDPE</b><span>película superficial de 7 '+MU+'m</span></div><div><b>Carga de CaCO&#8323;</b><span>sin recubrir, corte superior 20 - 45 '+MU+'m</span></div><div><b>Un solo proveedor</b><span>para polímero y carga</span></div></div><a class="ah-b o" href="/es/nuestro-producto#ipp-bitumen">Materiales para líneas de membranas '+ic('arrow',18)+'</a></div><div class="ah-ph3 ah-r"><div style="background-image:url('+B+P.mw+')"></div><div style="background-image:url('+B+P.mh+')"></div><div style="background-image:url('+B+P.me+')"></div></div></div></div></section>';
  }
  function gallery(){
   return '<section class="ah-s"><div class="ah-w"><div class="k">LISTO PARA EXPORTAR</div><h2>Empacado, asegurado y cargado</h2><p class="lead">Cargas reales de nuestros embarques: sacos tejidos, big bags y sacos de 25 kg con marca, cargados en contenedores completos.</p><div class="ah-gal">'+GAL.map(function(g){return '<div class="ah-g ah-r" style="background-image:url('+B+g[0]+')"><span>'+g[1]+'</span></div>'}).join('')+'</div><div class="ah-gs"><div>'+ic('box',22)+'Sacos tejidos, big bags o sacos de 25 kg</div><div>'+ic('ship',22)+'Contenedores completos desde puertos egipcios</div><div>'+ic('doc',22)+'Documentos de embarque completos</div></div></div></section>';
@@ -356,7 +356,7 @@ try{
 })();
 }catch(e){if(window.console)console.warn("AM-ES v4_home.0",e);}
 try{
-/* AM-PLAST v1 (2026-10-13): unified Recycled PP & PE page (data-driven). Edit the G array to change grades / MFR. */
+/* AM-PLAST v2 (2026-12-25): loads the grade-finder page from plastic/page-es.js. */
 (function(){
  if(window.__amPlastES) return; window.__amPlastES=1;
  var P=location.pathname;try{P=decodeURIComponent(P).normalize('NFC')}catch(e){}P=P.replace(/\/$/,'');
@@ -364,95 +364,39 @@ try{
   location.replace('/es/nuestro-producto'+(P==='/es/pellets-de-polipropileno'?'#polypropylene':'#polyethylene'));return;
  }
  if(['/plastico','/nuestro-producto'].indexOf(decodeURIComponent(location.pathname).toLowerCase().replace(/\/+$/,'').replace(/^\/es(?=\/|$)/,''))<0) return;
- var C=String.fromCharCode,B='https://assets.wuiltweb.com/241623/',D=C(176)+'C',MU=C(181);
- var T1='g/10 min (2.16 kg @ 230'+D+')', T2='g/10 min (2.16 kg @ 190'+D+')';
- var G=[
-  {id:'ipp',f:'PP',n:'PP raffia (IPP) para membranas asfálticas',c:'Negro: Eco, Medium y Premium',src:'Posconsumo y posindustrial',proc:['Membranas asfálticas'],mfr:'7 - 15',t:T1,img:'0814202213411462f8fb7a15b9b.jpg'},
-  {id:'pph',f:'PP',n:'Homopolímero de PP',c:'Blanco leche, blanco, verde, azul y rojo',src:'Posconsumo y posindustrial',proc:['Inyección'],mfr:'14 - 25',t:T1,img:'0814202214534162f90c757422e.jpg'},
-  {id:'raf',f:'PP',n:'PP raffia (IPP)',c:'Blanco (2 tonos), azul, verde y negro',src:'Posconsumo y posindustrial',proc:['Inyección','Extrusión'],mfr:'5 - 10',t:T1,img:'0814202214524262f90c3addce6.jpg'},
-  {id:'hdb',f:'PE',n:'HDPE, grado soplado',c:'Negro, verde, azul, gris y amarillo',src:'Posconsumo y posindustrial',proc:['Soplado','Extrusión'],mfr:'0.35 - 0.60',t:T2,img:'0814202214313662f90748ce60d.jpg'},
-  {id:'hdi',f:'PE',n:'HDPE, grado inyección',c:'Amarillo, verde, rojo, azul y blanco',src:'Posconsumo y posindustrial',proc:['Inyección'],mfr:'3.9 - 6.1',t:T2,img:'0814202213352762f8fa1f7b405.jpg'},
-  {id:'ld',f:'PE',n:'LDPE, grado película',c:'Blanco, azul, marrón oliva, gris y negro',src:'Posconsumo y posindustrial',proc:['Película','Extrusión'],mfr:'0.55 - 1.74',t:T2,img:'0814202213350062f8fa0419cbc.png'}
- ];
- var PROCS=['Inyección','Extrusión','Soplado','Película','Membranas asfálticas'];
- var FAQ=[
-  ['¿Qué grado reciclado se usa para membranas asfálticas impermeabilizantes?','PP raffia (IPP) negro, polipropileno isotáctico reciclado en tres grados (Eco, Medium y Premium), con un MFR de 7 - 15 g/10 min. También suministramos una película superficial delgada de HDPE para membranas.'],
-  ['¿Cómo se definen los grados?','Cada grado se define por tipo de polímero (PP o PE), color, material de origen e índice de fluidez (MFR). El grado exacto y el rango de MFR se confirman con cada cliente antes de cargar.'],
-  ['¿Para qué procesos sirven los pellets?','Moldeo por inyección (cajas, sillas, palés, artículos para el hogar), extrusión (alfombrillas, tuberías, lámina), soplado (botellas y envases), película y el componente polimérico de las membranas asfálticas.'],
-  ['¿Cómo se empaca y se envía el material?','En sacos tejidos o big bags, según su requerimiento, en contenedores completos de 40 pies desde Egipto: 27,5 t con carga manual sin palés, o 25 - 27 t en big bags sobre palés, según el grado. El pedido mínimo es un contenedor de 40 pies.'],
-  ['¿Cómo solicito una cotización?','Envíenos el grado, el rango de MFR, la cantidad y el puerto de destino mediante la página de contacto o por WhatsApp. Respondemos en un día hábil.']
- ];
- var css='.amp{max-width:1180px;margin:0 auto;padding:56px 20px;box-sizing:border-box;font-family:Inter,Poppins,Arial,sans-serif;color:#1D2939;line-height:1.55}.amp *{box-sizing:border-box}'+
- '.amp h2{font-family:Montserrat,Inter,sans-serif;color:#0F2B4F;font-size:32px;line-height:1.2;margin:0 0 10px;font-weight:700}.amp h3{font-family:Montserrat,Inter,sans-serif;color:#0F2B4F;font-size:20px;margin:0 0 6px}'+
- '.amp .k{color:#F2862E;font-weight:700;font-size:12px;letter-spacing:.12em;margin-bottom:6px}.amp .lead{color:#475467;font-size:16px;max-width:780px;margin:0 0 28px}'+
- '.amp-st{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 36px}.amp-st div{background:#F4F7FA;border-radius:14px;padding:18px;border:1px solid #DCE4EC}.amp-st b{display:block;font-family:Montserrat,Inter,sans-serif;font-size:28px;color:#0F2B4F;line-height:1.1}.amp-st span{font-size:12.5px;color:#475467;letter-spacing:.04em}'+
- '.amp-bar{position:sticky;top:112px;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);padding:12px 0;margin:0 0 18px;border-bottom:1px solid #DCE4EC;display:flex;gap:8px;flex-wrap:wrap;align-items:center}'+
- '.amp-bar button{border:1px solid #DCE4EC;background:#fff;color:#0F2B4F;border-radius:999px;padding:8px 16px;font-weight:600;font-size:13.5px;cursor:pointer;transition:all .2s}.amp-bar button:hover{border-color:#F2862E}.amp-bar button.on{background:#0F2B4F;border-color:#0F2B4F;color:#fff}.amp-bar .sp{flex:1}.amp-bar .cnt{font-size:13px;color:#667085}'+
- '.amp-g{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}'+
- '.amp-c{background:#fff;border:1px solid #DCE4EC;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}.amp-c:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,43,79,.14)}.amp-c.hide{display:none}'+
- '.amp-im{position:relative;aspect-ratio:4/3;overflow:hidden;background:#EEF2F6}.amp-im img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.amp-c:hover .amp-im img{transform:scale(1.05)}'+
- '.amp-bd{position:absolute;left:12px;top:12px;background:#0F2B4F;color:#fff;font-weight:700;font-size:12px;letter-spacing:.08em;padding:5px 11px;border-radius:999px}.amp-bd.pe{background:#F2862E}'+
- '.amp-in{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}.amp-in h3{margin:0}.amp-cl{font-size:13px;color:#667085}'+
- '.amp-sp{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13.5px;margin:6px 0}.amp-sp dt{color:#667085}.amp-sp dd{margin:0;font-weight:600;color:#0F2B4F}'+
- '.amp-mf{background:#FFF4EA;border-radius:10px;padding:10px 12px;margin-top:auto}.amp-mf b{font-size:20px;color:#0F2B4F;font-family:Montserrat,Inter,sans-serif}.amp-mf span{font-size:11.5px;color:#667085;display:block}'+
- '.amp-ac{display:flex;gap:8px;margin-top:10px}.amp-ac a{flex:1;text-align:center;text-decoration:none;border-radius:999px;padding:10px 8px;font-weight:700;font-size:13px;transition:all .2s}.amp-ac .a1{background:#F2862E;color:#fff}.amp-ac .a1:hover{box-shadow:0 6px 16px rgba(242,134,46,.4)}.amp-ac .a2{border:1px solid #0F2B4F;color:#0F2B4F}.amp-ac .a2:hover{background:#0F2B4F;color:#fff}'+
- '.amp-sec{margin-top:64px}.amp-tw{overflow:auto;border:1px solid #DCE4EC;border-radius:14px}.amp-t{width:100%;border-collapse:collapse;font-size:14px;min-width:720px}.amp-t th{background:#0F2B4F;color:#fff;text-align:left;padding:12px 14px;font-size:12.5px;letter-spacing:.06em}.amp-t td{padding:12px 14px;border-top:1px solid #EEF2F6}.amp-t tr:nth-child(even) td{background:#F8FAFC}.amp-t td:last-child{font-weight:700;color:#0F2B4F;white-space:nowrap}.amp-note{font-size:12.5px;color:#667085;margin-top:10px}'+
- '.amp-ft{display:grid;grid-template-columns:1.05fr 1fr;gap:0;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#0F2B4F,#0A1F3A);color:#fff}.amp-ft .tx{padding:34px}.amp-ft h2{color:#fff}.amp-ft p{color:#C9D6E3;margin:0 0 14px}.amp-ft .im{min-height:280px;background-size:cover;background-position:center}.amp-ft ul{margin:0 0 16px;padding:0;list-style:none}.amp-ft li{padding:8px 0;border-top:1px solid rgba(255,255,255,.14);font-size:14.5px}.amp-ft li b{color:#F2862E}'+
- '.amp-ap{display:flex;flex-wrap:wrap;gap:10px}.amp-ap span{background:#F4F7FA;border:1px solid #DCE4EC;border-radius:999px;padding:9px 16px;font-weight:600;font-size:14px;color:#0F2B4F}'+
- '.amp-pk{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}.amp-pk .im{border-radius:16px;min-height:260px;background-size:cover;background-position:center}.amp-pk .bx{background:#F4F7FA;border-radius:16px;padding:26px;border:1px solid #DCE4EC}.amp-pk li{margin:8px 0}'+
- '.amp-fq details{background:#fff;border:1px solid #DCE4EC;border-radius:12px;margin-bottom:10px;padding:0 18px}.amp-fq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;color:#0F2B4F;display:flex;justify-content:space-between;gap:12px}.amp-fq summary::-webkit-details-marker{display:none}.amp-fq summary:after{content:"+";color:#F2862E;font-size:22px;line-height:1}.amp-fq details[open] summary:after{content:"-"}.amp-fq p{margin:0 0 16px;color:#475467;font-size:14.5px}'+
- '.amp-cta{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#F2862E;color:#fff;border-radius:18px;padding:30px 34px}.amp-cta h3{color:#fff;font-size:24px;margin:0 0 4px}.amp-cta p{margin:0;opacity:.92}.amp-cta .b{display:flex;gap:10px;flex-wrap:wrap}.amp-cta a{text-decoration:none;font-weight:700;border-radius:999px;padding:12px 22px;font-size:14.5px}.amp-cta .w{background:#fff;color:#0F2B4F}.amp-cta .o{border:2px solid #fff;color:#fff}'+
- '@media(max-width:980px){.amp-g{grid-template-columns:repeat(2,1fr)}.amp-st{grid-template-columns:repeat(2,1fr)}.amp-ft,.amp-pk{grid-template-columns:1fr}.amp-bar{top:0}}'+
- '@media(max-width:620px){.amp-im{aspect-ratio:16/10}.amp{padding:36px 16px}.amp h2{font-size:25px}.amp-g{grid-template-columns:1fr}.amp-ft .tx{padding:24px}.amp-cta{padding:24px}}'+
- '@media(prefers-reduced-motion:reduce){.amp *{transition:none!important}}';
- var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
- function wa(t){return 'https://wa.me/201146006496?text='+encodeURIComponent('Hola equipo de Al Manara, los encontré en manaragrp.com. Me interesa: '+t+'. Cantidad: ... / Destino: ...')}
- function card(g){
-  var ac=g.f==='PP'?'':'pe';
-  return '<div class="amp-c" data-f="'+g.f+'" data-p="'+g.proc.join('|')+'" id="amp-'+g.id+'"><div class="amp-im"><img loading="lazy" alt="Pellets reciclados: '+g.n+', '+g.c+' - Al Manara, Egipto" src="'+B+g.img+'"><span class="amp-bd '+ac+'">'+g.f+'</span></div><div class="amp-in"><div><h3>'+g.n+'</h3><div class="amp-cl">'+g.c+'</div></div><dl class="amp-sp"><dt>Origen</dt><dd>'+g.src+'</dd><dt>Proceso</dt><dd>'+g.proc.join(', ')+'</dd></dl><div class="amp-mf"><span>MFR</span><b>'+g.mfr+'</b><span>'+g.t+'</span></div><div class="amp-ac"><a class="a1" href="'+wa(g.n+' '+g.c)+'" target="_blank" rel="noopener">Solicitar cotización</a><a class="a2" href="/es/cont%C3%A1ctenos">Contacto</a></div></div></div>';
- }
- function build(){
-  var h='<div class="k">POLIPROPILENO Y POLIETILENO RECICLADOS</div><h2>Una sola gama. Cada grado, claramente definido.</h2><p class="lead">Pellets reciclados de PP y PE desde Egipto, definidos por polímero, color, origen e índice de fluidez, para moldeo por inyección, extrusión, soplado, película y membranas asfálticas impermeabilizantes.</p>';
-  h+='<div class="amp-st"><div><b>'+G.length+'</b><span>FAMILIAS</span></div><div><b>2</b><span>FAMILIAS DE POLÍMEROS &middot; PP Y PE</span></div><div><b>5</b><span>PROCESOS</span></div><div><b>FCL</b><span>CONTENEDORES COMPLETOS</span></div></div>';
-  h+='<div class="amp-bar" id="amp-bar"><button class="on" data-f="ALL">Todos los grados</button><button data-f="PP">Polipropileno (PP)</button><button data-f="PE">Polietileno (PE)</button><span class="sp"></span>'+PROCS.map(function(p){return '<button data-p="'+p+'">'+p+'</button>'}).join('')+'<span class="cnt" id="amp-cnt"></span></div>';
-  h+='<div class="amp-g" id="amp-grid">'+G.map(card).join('')+'</div>';
-  h+='<div class="amp-sec" id="amp-compare"><div class="k">COMPARAR</div><h2>Todos los grados de un vistazo</h2><div class="amp-tw"><table class="amp-t"><thead><tr><th>GRADO</th><th>POLÍMERO</th><th>COLOR</th><th>ORIGEN</th><th>PROCESO</th><th>MFR (g/10 min)</th></tr></thead><tbody>'+G.map(function(g){return '<tr><td>'+g.n+'</td><td>'+g.f+'</td><td>'+g.c+'</td><td>'+g.src+'</td><td>'+g.proc.join(', ')+'</td><td>'+g.mfr+'</td></tr>'}).join('')+'</tbody></table></div><p class="amp-note">MFR: PP a 230'+D+' / 2.16 kg, PE a 190'+D+' / 2.16 kg. Rangos típicos; el grado exacto y el rango de MFR se confirman con cada cliente antes de cargar.</p></div>';
-  h+='<div class="amp-sec"><div class="amp-ft"><div class="tx"><div class="k">MEMBRANAS ASFÁLTICAS IMPERMEABILIZANTES</div><h2>Materiales para fabricantes de membranas</h2><p>Dos productos para la línea de membranas: PP raffia (IPP) reciclado para el compuesto polimérico y una película superficial delgada de HDPE.</p><ul><li><b>PP raffia (IPP) negro</b> &middot; MFR 7 - 15 g/10 min, grados Eco, Medium y Premium</li><li><b>Película superficial de HDPE</b> &middot; espesor 7 &plusmn; 2 '+MU+'m, peso unitario 7 &plusmn; 0.5 g/m&sup2;</li><li>Resistencia al calor &ge; 120 '+D+' &middot; elongación &ge; 200 % (longitudinal)</li><li>Tensión &ge; 3.0 N/10 mm (longitudinal) &middot; unos 130,000 m&sup2; por tonelada &middot; impresión a uno o dos colores</li></ul><a href="'+wa('PP raffia (IPP) / película superficial de HDPE para membranas asfálticas')+'" target="_blank" rel="noopener" style="display:inline-block;background:#F2862E;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 22px">Consultar materiales para membranas</a></div><div class="im" style="background-image:url('+B+'bitumen-app-membrane-500x500.jpg)"></div></div></div>';
-  h+='<div class="amp-sec"><div class="k">APLICACIONES</div><h2>Dónde se usan estos pellets</h2><div class="amp-ap"><span>Moldeo por inyección: cajas, sillas, mesas, palés, artículos para el hogar</span><span>Soplado: botellas de detergente, envases</span><span>Extrusión: alfombrillas, tuberías agrícolas, lámina</span><span>Película</span><span>Raffia y sacos tejidos</span><span>Membranas asfálticas impermeabilizantes</span></div></div>';
-  h+='<div class="amp-sec"><div class="amp-pk"><div class="im" style="background-image:url('+B+'0906202112193161360753c9f93.jpeg)"></div><div class="bx"><div class="k">EMBALAJE Y CARGA</div><h2>Empacado para exportación</h2><ul style="padding-left:18px;margin:0"><li>Sacos tejidos o big bags, según su requerimiento</li><li>Contenedores completos de 40 pies desde Egipto (mínimo 1)</li><li>27,5 t con carga manual, 25 - 27 t sobre palés</li><li>Grado y rango de MFR confirmados con usted antes de cargar</li></ul></div></div></div>';
-  h+='<div class="amp-sec amp-fq"><div class="k">PREGUNTAS FRECUENTES</div><h2>PP y PE reciclados: preguntas comunes</h2>'+FAQ.map(function(q){return '<details><summary>'+q[0]+'</summary><p>'+q[1]+'</p></details>'}).join('')+'</div>';
-  h+='<div class="amp-sec"><div class="amp-cta"><div><h3>Díganos su grado, MFR y destino</h3><p>Nuestro equipo de soporte técnico recomienda un grado adecuado y confirma disponibilidad. Respondemos en un día hábil.</p></div><div class="b"><a class="w" href="'+wa('pellets reciclados de PP / PE')+'" target="_blank" rel="noopener">Soporte técnico por WhatsApp</a><a class="o" href="/es/cont%C3%A1ctenos">Solicitar cotización</a></div></div></div>';
-  return h;
- }
- function filt(w){
-  var f='ALL',p=null;
-  function apply(){var n=0;w.querySelectorAll('#amp-grid .amp-c').forEach(function(c){var ok=(f==='ALL'||c.getAttribute('data-f')===f)&&(!p||c.getAttribute('data-p').split('|').indexOf(p)>-1);c.classList.toggle('hide',!ok);if(ok)n++});w.querySelector('#amp-cnt').textContent=n+' de '+G.length+' familias';
-   w.querySelectorAll('#amp-bar button').forEach(function(b){var on=b.hasAttribute('data-f')?(!p&&b.getAttribute('data-f')===f):(b.getAttribute('data-p')===p);b.classList.toggle('on',on)})}
-  w.querySelectorAll('#amp-bar button').forEach(function(b){b.onclick=function(){if(b.hasAttribute('data-f')){f=b.getAttribute('data-f');p=null}else{p=(p===b.getAttribute('data-p'))?null:b.getAttribute('data-p');f='ALL'}apply()}});
-  apply();
-  window.__ampSet=function(x){f=x;p=null;apply()};
- }
- function ld(){
-  var s=document.createElement('script');s.type='application/ld+json';s.setAttribute('data-am-plast','1');
-  s.textContent=JSON.stringify({'@context':'https://schema.org','@graph':[{'@type':'FAQPage','mainEntity':FAQ.map(function(q){return {'@type':'Question','name':q[0],'acceptedAnswer':{'@type':'Answer','text':q[1]}}})},{'@type':'ItemList','name':'Pellets reciclados de PP y PE - Al Manara Plast','itemListElement':G.map(function(g,i){return {'@type':'ListItem','position':i+1,'name':g.n+' '+g.c+' (MFR '+g.mfr+' '+g.t+')'}})}]});
-  document.head.appendChild(s);
- }
+ var cs=document.currentScript,H=['cdn','fastly','gcore'],R0=/^https:\/\/\w+(\.jsdelivr\.net\/gh\/[^@]+@[0-9a-f]+\/)es-all\.js/,m=R0.exec(cs&&cs.src||((document.querySelector('script[src*="/es-all.js"]')||{}).src)||'');
+ if(!m) return;
+ var hi=0,base='',root=null;
+ function load(){var s=document.createElement('script');base='https://'+H[hi]+m[1]+'plastic/';s.src=base+'page-es.js';s.onerror=function(){if(++hi<H.length)load()};s.onload=start;document.head.appendChild(s)}
  function mount(){
   if(document.getElementById('am-plast')) return true;
   var ws=[].slice.call(document.querySelectorAll('.section-preview-wrapper,.section-editor-wrapper'));
-  var foot=ws.filter(function(e){return /^(P[aá]gina de inicio|INICIO)\s*\n?\s*(Sobre nosotros|QUI[EÉ]NES SOMOS)/i.test((e.innerText||'').trim())}).pop();
+  var foot=ws.filter(function(e){return /^(P[aá]gina de inicio|INICIO)\s*\n?\s*(Sobre nosotros|QUI[EÉ]NES SOMOS)/i.test((e.innerText||e.textContent||'').trim())}).pop();
   if(!foot) return false;
   var hide=ws.filter(function(e){return e!==foot});
+  var pg=window.__amPlastPage,first=!root;
+  if(first) root=pg.make(base);
   hide.forEach(function(e){e.style.display='none'});
-  var w=document.createElement('div');w.id='am-plast';w.className='amp';w.innerHTML=build();
   var a=foot;while(a.parentElement&&hide.length&&!a.parentElement.contains(hide[0]))a=a.parentElement;
-  a.parentElement.insertBefore(w,a);w.insertAdjacentHTML('beforebegin','<section style="height:250px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 20px;box-sizing:border-box;background:linear-gradient(rgba(10,31,58,.82),rgba(10,31,58,.82)),url(https://assets.wuiltweb.com/241623/08312022091309630f262528c16.jpg) center/cover no-repeat"><h1 style="margin:0;color:#fff;font:500 clamp(31.5px,8.4vw,48px)/1.15 Montserrat,Inter,Arial,sans-serif">AL MANARA PLAST – Pellets reciclados de PP y PE desde Egipto</h1></section>');w.insertAdjacentHTML('afterend','<section style="background:#0F2B4F;color:#fff;padding:56px 20px;text-align:center;font-family:Inter,Poppins,Arial,sans-serif"><div style="max-width:760px;margin:0 auto"><h2 style="font-family:Montserrat,Inter,sans-serif;color:#fff;font-size:30px;font-weight:700;line-height:1.2;margin:0 0 10px">¿Listo para hablar de su requerimiento?</h2><p style="margin:0 0 22px;color:#D6DEE9;font-size:16px;line-height:1.55">Envíenos el material, la cantidad y el destino. Nuestro equipo técnico le responde en un día hábil.</p><a href="/es/'+encodeURI('contáctenos')+'" style="display:inline-block;background:#F2862E;color:#fff;font-weight:600;padding:13px 28px;border-radius:999px;text-decoration:none">Solicitar cotización</a></div></section>');
-  filt(w);ld();
-  function go(){var m={'#polypropylene':'PP','#polyethylene':'PE'}[location.hash];if(m){window.__ampSet(m);var b=w.querySelector('#amp-bar');if(b)b.scrollIntoView({behavior:'smooth',block:'start'})}}
-  go();addEventListener('hashchange',go);
+  a.parentElement.insertBefore(root,a);
+  if(first){
+   try{pg.run(root,base)}catch(e){root.className='';if(window.console)console.error('AM-PLAST',e)}
+   var s=document.createElement('script');s.type='application/ld+json';s.setAttribute('data-am-plast','1');s.textContent=JSON.stringify(pg.ld);document.head.appendChild(s);
+   go();
+  }
   return true;
  }
- var n=0,iv=setInterval(function(){if(mount()||++n>60)clearInterval(iv)},400);
+ function go(){
+  var h=location.hash.slice(1),f={polypropylene:'pp',polyethylene:'pe'}[h],t;
+  if(f){var b=root.querySelector('#pl-fam button[data-v="'+f+'"]');if(b)b.click();t=document.getElementById('pl-finder')}
+  else if(h)try{t=root.querySelector('[id="'+h.replace(/[^\w-]/g,'')+'"]')}catch(e){}
+  if(t)setTimeout(function(){t.scrollIntoView({block:'start'})},60);
+ }
+ function start(){
+  mount();addEventListener('hashchange',go);
+  var n=0,iv=setInterval(function(){mount();if(++n>150)clearInterval(iv)},400);
+ }
+ load();
 })();
 }catch(e){if(window.console)console.warn("AM-ES v4_plast.0",e);}
 try{
