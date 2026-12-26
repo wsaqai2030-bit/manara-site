@@ -1215,7 +1215,7 @@ all('header a:not([href]),footer a:not([href])',function(a){var t=txt(a);if(ETX.
 if(/^\/am-mining\/?$/.test(location.pathname))all('a[href="#"]',function(a){if(/^AM-TL/.test(txt(a)))a.setAttribute('href','#talc-technical-center')});
 var b=document.querySelector('header [class*="mobileMenuContainer"]');
 if(b&&window.innerWidth<992){var r=b.getBoundingClientRect();if(r.width)all('header button',function(x){
-if(!/^(EN|FR|ES|PT)$/.test(txt(x))||x.style.transform)return;var q=x.getBoundingClientRect(),o=q.right+8-r.left;
+if(!/^(EN|FR|ES|PT|DE)$/.test(txt(x))||x.style.transform)return;var q=x.getBoundingClientRect(),o=q.right+8-r.left;
 if(q.width&&q.left<r.left&&o>0&&o<60)x.style.transform='translateX(-'+Math.ceil(o)+'px)'})}
 }
 var key='';
