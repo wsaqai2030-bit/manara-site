@@ -94,12 +94,13 @@ function fail(){var st=$id('fst'),a=document.createElement('a');st.textContent="
 $id('b_em').onclick=function(){if(!busy&&okf())$id('enquiry').dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}))};
 $id('enquiry').addEventListener('submit',function(ev){ev.preventDefault();if(busy)return;
  var f=this,b=$id('b_em'),st=$id('fst'),v=function(i){return $id(i).value.trim()},ac=window.AbortController?new AbortController():null,
- fd=function(t,n,x,r){return{type:t,required:!!r,value:x,field_name:n}};
+ fd=function(t,n,x,r){return{type:t,required:!!r,value:x,field_name:n}},
+ ph=function(x){x=x.replace(/[\u0660-\u0669\u06F0-\u06F9]/g,function(c){return c.charCodeAt(0)&15});var d=x.replace(/\D/g,'');return d.length<7||d.length>15?'':(/^\D*\+/.test(x)?'+':'')+d};
  busy=1;b.disabled=true;b.style.opacity='.6';st.textContent="Enviando su consulta…";
  var tm=setTimeout(function(){ac&&ac.abort()},20000),end=function(){clearTimeout(tm);busy=0;b.disabled=false;b.style.opacity=''};
- fetch('https://api.wuilt.com/7634089/submitv2',{credentials:'include',headers:{Accept:'application/json','Content-Type':'application/json'},method:'post',signal:ac?ac.signal:undefined,
-  body:JSON.stringify({subject:'First Form',recipients:['mohandes_waleed@yahoo.com',MAIL],fields:[fd('Text','Name',v('f_n')),fd('Email','Email',v('f_e')),fd('Phone','Phone',v('f_p')),fd('TextArea','Message','Plastic page ES | '+msg().replace(/\s*\n+\s*/g,' | '))]})})
- .then(function(r){if(!r.ok)throw 0;end();f.reset();st.textContent="Gracias. Su consulta se ha enviado y nuestro equipo le responderá."},function(e){throw e}).catch(function(){end();fail()})});
+ var go=function(p){return fetch('https://api.wuilt.com/7634089/submitv2',{credentials:'include',headers:{Accept:'application/json','Content-Type':'application/json'},method:'post',signal:ac?ac.signal:undefined,
+  body:JSON.stringify({subject:'First Form',recipients:['mohandes_waleed@yahoo.com',MAIL],fields:[fd('Text','Name',v('f_n')),fd('Email','Email',v('f_e')),fd('Phone','Phone',p),fd('TextArea','Message','Plastic page ES | '+msg().replace(/\s*\n+\s*/g,' | '))]})})},p0=ph(v('f_p'));
+ go(p0).then(function(r){return r.status===403&&p0?go(''):r}).then(function(r){if(!r.ok)throw 0;end();f.reset();st.textContent="Gracias. Su consulta se ha enviado y nuestro equipo le responderá."},function(e){throw e}).catch(function(){end();fail()})});
 (function(){var rv=[].slice.call(root.querySelectorAll('.rv')),red=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
  function cnt(el){if(red||el.dataset.done)return;el.dataset.done=1;var to=+el.dataset.to,d=+el.dataset.dec,t0=null;
   function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/900);el.textContent=(to*(1-Math.pow(1-k,3))).toFixed(d).replace('.',',');if(k<1)requestAnimationFrame(f);else el.textContent=to.toFixed(d).replace('.',',')}requestAnimationFrame(f)}
