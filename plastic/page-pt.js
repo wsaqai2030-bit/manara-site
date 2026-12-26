@@ -98,7 +98,7 @@ $id('enquiry').addEventListener('submit',function(ev){ev.preventDefault();if(bus
  busy=1;b.disabled=true;b.style.opacity='.6';st.textContent="Enviando sua consulta…";
  var tm=setTimeout(function(){ac&&ac.abort()},20000),end=function(){clearTimeout(tm);busy=0;b.disabled=false;b.style.opacity=''};
  fetch('https://api.wuilt.com/7634089/submitv2',{credentials:'include',headers:{Accept:'application/json','Content-Type':'application/json'},method:'post',signal:ac?ac.signal:undefined,
-  body:JSON.stringify({subject:'Plastic page PT',recipients:[MAIL],fields:[fd('Text','Name',v('f_n'),1),fd('Email','Email',v('f_e')),fd('Phone','Phone',v('f_p')),fd('TextArea','Message',msg().replace(/\s*\n+\s*/g,' | '),1)]})})
+  body:JSON.stringify({subject:'First Form',recipients:['mohandes_waleed@yahoo.com',MAIL],fields:[fd('Text','Name',v('f_n')),fd('Email','Email',v('f_e')),fd('Phone','Phone',v('f_p')),fd('TextArea','Message','Plastic page PT | '+msg().replace(/\s*\n+\s*/g,' | '))]})})
  .then(function(r){if(!r.ok)throw 0;end();f.reset();st.textContent="Obrigado. Sua consulta foi enviada e nossa equipe responderá."},function(e){throw e}).catch(function(){end();fail()})});
 (function(){var rv=[].slice.call(root.querySelectorAll('.rv')),red=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
  function cnt(el){if(red||el.dataset.done)return;el.dataset.done=1;var to=+el.dataset.to,d=+el.dataset.dec,t0=null;
