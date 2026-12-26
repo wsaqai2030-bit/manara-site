@@ -1180,8 +1180,8 @@ if(window.__amHyd)window.__amHyd(start);else if(document.readyState==='complete'
 /* contact-form */
 (function(){
 if(window.__amForm)return;window.__amForm=1;
-var P=decodeURIComponent(location.pathname),L=/^\/fr(\/|$)/.test(P)?'fr':/^\/es(\/|$)/.test(P)?'es':/^\/pt(\/|$)/.test(P)?'pt':'en';
-var MSG={en:'Material and grade, monthly quantity, destination port',fr:'Matière et grade, quantité mensuelle, port de destination',es:'Material y grado, cantidad mensual, puerto de destino',pt:'Material e grau, quantidade mensal, porto de destino'}[L];
+var P=decodeURIComponent(location.pathname),L=/^\/fr(\/|$)/.test(P)?'fr':/^\/es(\/|$)/.test(P)?'es':/^\/pt(\/|$)/.test(P)?'pt':/^\/de(\/|$)/.test(P)?'de':'en';
+var MSG={en:'Material and grade, monthly quantity, destination port',fr:'Matière et grade, quantité mensuelle, port de destination',es:'Material y grado, cantidad mensual, puerto de destino',pt:'Material e grau, quantidade mensal, porto de destino',de:'Material und Sorte, Monatsmenge, Bestimmungshafen'}[L];
 function fix(){[].forEach.call(document.querySelectorAll('form'),function(f){
 var t=f.querySelector('textarea'),i=[].slice.call(f.querySelectorAll('input')).filter(function(x){return x.type==='text'||x.type==='email'});
 var m=i.filter(function(x){return /mail|@|courriel|correo/i.test(x.placeholder)})[0];
@@ -1198,16 +1198,16 @@ if(window.__amHyd)window.__amHyd(start);else if(document.readyState==='complete'
 /* AM-LINKS: one place that keeps internal links and #section links working in all languages (2026-12-25) */
 (function(){
 if(window.__amLinks)return;window.__amLinks=1;
-var CT={es:'/es/cont%C3%A1ctenos',fr:'/fr/nous-contacter',pt:'/pt/contate-nos'},
-PL={es:'/es/nuestro-producto',fr:'/fr/notre-produit',pt:'/pt/pl%C3%A1stico'},
+var CT={es:'/es/cont%C3%A1ctenos',fr:'/fr/nous-contacter',pt:'/pt/contate-nos',de:'/de/kontakt'},
+PL={es:'/es/nuestro-producto',fr:'/fr/notre-produit',pt:'/pt/pl%C3%A1stico',de:'/de/kunststoffe'},
 ET='/fr/l%27%C3%A9thique-des-affaires',ETX=/^l.\u00e9thique des affaires$/i;
-function lang(){var m=/^\/(es|fr|pt)(\/|$)/i.exec(location.pathname);return m?m[1].toLowerCase():''}
+function lang(){var m=/^\/(es|fr|pt|de)(\/|$)/i.exec(location.pathname);return m?m[1].toLowerCase():''}
 function all(s,f){[].forEach.call(document.querySelectorAll(s),f)}
 function txt(a){return (a.textContent||'').replace(/\s+/g,' ').trim()}
 function set(a,h){if(a.getAttribute('href')!==h)a.setAttribute('href',h)}
 function fix(){
 var L=lang();
-all('a[href*="/es/contact-us"],a[href*="/fr/contact-us"],a[href*="/pt/contact-us"]',function(a){var m=/\/(es|fr|pt)\/contact-us/.exec(a.getAttribute('href'));if(m)set(a,CT[L||m[1]])});
+all('a[href*="/es/contact-us"],a[href*="/fr/contact-us"],a[href*="/pt/contact-us"],a[href*="/de/contact-us"]',function(a){var m=/\/(es|fr|pt|de)\/contact-us/.exec(a.getAttribute('href'));if(m)set(a,CT[L||m[1]])});
 if(L)all('a[href*="/plastic#"]',function(a){var m=/^(?:https?:\/\/(?:www\.)?manaragrp\.com)?\/plastic#(polypropylene|polyethylene)$/.exec(a.getAttribute('href'));if(m)set(a,PL[L]+'#'+m[1])});
 if(L==='fr'){
 all('header a:not([href]),footer a:not([href])',function(a){var t=txt(a);if(ETX.test(t))a.setAttribute('href',ET);else if(/^accueil$/i.test(t))a.setAttribute('href','/fr')});
@@ -1222,7 +1222,7 @@ var key='';
 function hash(){
 var id=location.hash.slice(1),k=location.pathname+location.hash;if(k===key)return;key=k;
 try{id=decodeURIComponent(id)}catch(e){}
-var pl=/^(\/plastic|\/es\/nuestro-producto|\/fr\/notre-produit|\/pt\/pl%C3%A1stico)\/?$/i.test(location.pathname);if(pl&&/^(polypropylene|polyethylene)$/.test(id))id='pl-finder';
+var pl=/^(\/plastic|\/es\/nuestro-producto|\/fr\/notre-produit|\/pt\/pl%C3%A1stico|\/de\/kunststoffe)\/?$/i.test(location.pathname);if(pl&&/^(polypropylene|polyethylene)$/.test(id))id='pl-finder';
 if(!id)return;
 var stop=0,n=0,good=0,ev=['wheel','touchmove','keydown','mousedown'];
 function off(){stop=1;ev.forEach(function(e){window.removeEventListener(e,off,true)})}
